@@ -1,0 +1,166 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* header css */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: #222;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navbar a{
+    color: white;
+    transition: color 0.3s;
+    text-decoration: none;
+}
+.navbar a:hover{
+    color: aqua;
+    
+}
+/* header css end  */
+
+/* home section css  */
+
+.home{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('painting-mountain-lake-with-mountain-background.jpg') 
+    center/cover;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: aliceblue;
+    text-align: center;
+}
+.home h2{
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+.home p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.parentbtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn{
+    background: rgb(57, 130, 159);
+    color:white;
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    width: 150px;
+    transition: 0.3s;
+}
+.btn:hover{
+    background-color: rgb(18, 92, 92);
+    
+}
+
+
+/* home section css end  */
+
+/* about secton css */
+.about{
+    padding: 60px 20px;
+    text-align: center;
+    background-color:#f4f0f0e0;
+}
+.about h2{
+    margin-bottom: 20px;
+    color:#222;
+}
+
+/* about section css end */
+
+/* service section css */
+.services{
+    padding: 60px 20px;
+    text-align: center;
+}
+.service-boxes{
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+   margin-top: 30px; 
+}
+.box{
+    background: rgb(74, 156, 156);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    max-width: 200px;
+    transition: transform 0.3s;
+}
+.box:hover{
+    transform: translateY(-5px);
+}
+
+/* service section css end  */
+
+/* portfolio section css */
+.portfolio {
+    padding: 60px 20px;
+    background-color:#f4f0f0e0;
+    text-align: center;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 15px;
+    margin: 30px;
+}
+.item{
+    background-color: #b5b3b3;
+    padding: 50px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.item:hover{
+    transform: scale(1.05);
+    background: #8b8989;
+}
+/* portfolio section css end */
+/* 
+contact section css */
+.contact{
+    padding: 60px 20px;
+    text-align: center;
+}
+.contact form{
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,.contact textarea{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+footer{
+    text-align: center;
+    padding: 15px;
+    color: white;
+    background: #222;
+}
